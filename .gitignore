@@ -1,0 +1,30 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+
+# Power BI inputs / converted outputs (binary + large project trees)
+pbix_files/
+converted_pbip_files/
+_pbip/
+_work_copies/
+*.pbix
+*.pbip
+*.pbit
+*.abf
+
+# Local automation / inspect artifacts
+controls_dump.txt
+conversion_log.csv
+*.log
+inspect_run.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
